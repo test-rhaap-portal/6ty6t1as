@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: 6ty6t1as
+  description: testing EE environment [SCM] 6ty6t1as
+  tags:
+    - execution-environment
+    - scm
+    - 6ty6t1as
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/managed-by-location: github.com?repo=6ty6t1as&owner=test-rhaap-portal
+    ansible.io/scm-provider: github
+    backstage.io/source-template: template:default/ansible-execution-environment-builder-start-from-scratch
+spec:
+  type: execution-environment
+  owner: user:default/admin
+  lifecycle: production
